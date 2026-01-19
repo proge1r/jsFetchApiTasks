@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Task 02 - Update Post</title>
+    <style>
+        .error { color: red; font-weight: bold; }
+        .success { color: green; font-weight: bold; }
+        form div { margin-bottom: 10px; }
+    </style>
+</head>
+<body>
+    <h2>Update Post Details</h2>
+    <form id="post-form">
+        <div>
+            <label for="title">Title:</label><br>
+            <input type="text" id="title" required style="width: 300px;">
+        </div>
+        <div>
+            <label for="body">Body:</label><br>
+            <textarea id="body" required style="width: 300px; height: 100px;"></textarea>
+        </div>
+        <button type="submit">Update Post</button>
+    </form>
+    <div id="status"></div>
+
+    <script type="module" src="main.js"></script>
+</body>
+</html>
